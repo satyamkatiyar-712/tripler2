@@ -9,24 +9,37 @@ This is a frontend AI application built for the Frontend Internship Assignment. 
 
 To run this project locally, follow these steps:
 
-1. **Clone the repository:**
-   ```bash
-   git clone [Your-Repo-Link-Here]
-   cd [Your-Repo-Name]
-Install dependencies:
+## Installation
 
-Bash
+1. **Clone the repository**
+
+```bash
+git clone https://github.com/satyamkatiyar-712/tripler2.git
+```
+
+2. **Navigate to the project directory**
+
+```bash
+cd tripler2
+```
+
+3. **Install dependencies**
+
+```bash
 npm install
-Environment Variables:
-Create a .env file in the root directory and add your Groq API key:
+```
 
-Code snippet
-VITE_GROQ_API_KEY=your_groq_api_key_here
-Run the app:
+4. **Create a `.env` file**
 
-Bash
-npm start
-(Note: Ensure your package.json has "start": "vite" under scripts to make this command work).
+```env
+VITE_GROQ_API_KEY=your_groq_api_key
+```
+
+5. **Start the development server**
+
+```bash
+npm run dev
+```
 
 💡 Usage
 Open the app in your browser (usually http://localhost:5173).
