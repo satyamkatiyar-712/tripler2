@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
+import { Link } from 'react-router-dom';
 
 export default function SearchPanel({ onGenerate }) {
   const [formData, setFormData] = useState({
@@ -26,7 +27,16 @@ export default function SearchPanel({ onGenerate }) {
   );
 
   return (
-    <div className="min-h-screen w-full flex flex-col items-center justify-center px-4 py-20">
+    <div className="relative min-h-screen w-full flex flex-col items-center justify-center px-4 py-20">
+
+      <div className="absolute right-0 top-0 z-50 p-8">
+          <Link
+            to="/"
+            className="bg-white text-black  px-3 md:px-6 py-1 md:py-2.5 rounded-full font-bold text-sm uppercase tracking-wide hover:bg-orange-300 transition-colors"
+          >
+            Home
+          </Link>
+        </div>
       
       
       <div className="w-full max-w-4xl search-anim text-center mb-10">

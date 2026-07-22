@@ -47,7 +47,7 @@ export default function CtaSection() {
   }, { scope: sectionRef });
 
   return (
-    <section ref={sectionRef} className="relative h-screen w-full bg-black/40 text-[#111111] font-sans flex flex-col items-center justify-center overflow-hidden mt-20 md:mt-30">
+    <section ref={sectionRef} className="relative min-h-screen w-full max-w-7xl mx-auto bg-black/40 text-[#111111] font-sans flex flex-col items-center justify-center overflow-hidden mt-20 md:mt-30">
 
      
       <div className="absolute top-0 left-0 w-full h-[50vh] bg-linear-to-b from-white to-transparent z-20 pointer-events-none"></div>
